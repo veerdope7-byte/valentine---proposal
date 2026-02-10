@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<HTML>
+<HEAD>
+  <TITLE>FOR YOU ❤️</TITLE>
+  <STYLE>
+    BODY {
+      BACKGROUND-COLOR: #FFE6EB;
+      FONT-FAMILY: ARIAL, SANS-SERIF;
+      TEXT-ALIGN: CENTER;
+      PADDING: 40PX;
+    }
+    H1 {
+      COLOR: #D6336C;
+    }
+    BUTTON {
+      BACKGROUND-COLOR: #FF4D6D;
+      COLOR: WHITE;
+      BORDER: NONE;
+      PADDING: 15PX 30PX;
+      FONT-SIZE: 20PX;
+      BORDER-RADIUS: 10PX;
+      CURSOR: POINTER;
+      MARGIN: 10PX;
+    }
+    BUTTON:HOVER {
+      BACKGROUND-COLOR: #D6336C;
+    }
+
+    /* ===== ADDED CODE START ===== */
+    BODY {
+    position: relative;
+    BACKGROUND-COLOR: #FFE6EB;
+    FONT-FAMILY: ARIAL, SANS-SERIF;
+    TEXT-ALIGN: CENTER;
+    PADDING: 40PX;
+  }
+
+    /* ===== ADDED CODE END ===== */
+  </STYLE>
+</HEAD>
+<BODY>
+
+  <H1>BABYY HAI TUH MERA❤️</H1>
+
+  <P>CHANGE THIS LINE TO A SWEET MESSAGE ABOUT HER.</P>
+
+  <P>CHANGE THIS LINE TO SOMETHING PERSONAL YOU LOVE ABOUT HER.</P>
+
+  <H2>WILL YOU BE MY VALENTINE? 💌</H2>
+
+  <BUTTON ONCLICK="ALERT('ILOVEYOUUU MERII JAAAAN BHOUT SARA SHE SAID YES!!! ❤️🥰')">YES</BUTTON>
+
+  <!-- ===== ADDED CODE START ===== -->
+  <BUTTON ID="noBtn">NO</BUTTON>
+
+  <SCRIPT>
+    const noBtn = document.getElementById("noBtn");
+
+    function moveButton() {
+      const x = Math.random() * (window.innerWidth - noBtn.offsetWidth);
+      const y = Math.random() * (window.innerHeight - noBtn.offsetHeight);
+
+      noBtn.style.left = x + "px";
+      noBtn.style.top = y + "px";
+    }
+
+    noBtn.addEventListener("mouseover", moveButton);
+    noBtn.addEventListener("click", moveButton);
+  </SCRIPT>
+  <!-- ===== ADDED CODE END ===== -->
+
+</BODY>
+</HTML>
